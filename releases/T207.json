@@ -1,0 +1,18 @@
+{
+  "application": "GoogleSaada V9",
+  "coverage": "Selected fixtures only. Availability varies by fixture and market.",
+  "coverage_review": true,
+  "form_only": 1,
+  "partial_or_held": 4,
+  "predictions_in_sample": 41,
+  "release": "v9-t207",
+  "sampled": 42,
+  "scope": "Match availability and single-match retry",
+  "site_sha256": {
+    "GoogleSaada_portfolio.json": "f689f96518502897a33aee264e1ded26638addf2f8bfc8097f8a0420c647ef85",
+    "README.md": "2635e292bf3d3dd5d78552a7fd66e9159a4c23e8a78bc1e1c8cd5b4a1d32c292",
+    "index.html": "4231a02276aa3dd60b2156403d60f2056d94cc3446b5fec5bff3af15b841e671"
+  },
+  "source": "https://github.com/Raymuz/GoogleSaadaModel/tree/v9-t207/releases/T207",
+  "space_revision": "12af8782dc0b54047e0304d5d6739f6dc0e8d397"
+}

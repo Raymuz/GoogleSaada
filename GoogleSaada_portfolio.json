@@ -1,16 +1,17 @@
 {
   "portfolio": true,
   "slug": "googlesaada",
-  "title": "GoogleSaada — Soccer AI & Analytics",
-  "description": "Soccer analytics and match prediction research platform featuring fixtures, model-based predictions, recommendations, live scores, and an AI agent. Production readiness of individual features is still being validated.",
+  "title": "GoogleSaada — Sports predictions and live scores",
+  "description": "Explore fixtures, compare match predictions and follow results across soccer, NFL, NBA, WNBA and NCAA men’s and women’s basketball.",
   "category": "Sports AI",
   "tags": [
-    "Python",
+    "Sports Analytics",
     "Machine Learning",
-    "Soccer Analytics",
-    "Predictions",
-    "AI Agents",
-    "Gradio"
+    "Soccer",
+    "NFL",
+    "NBA",
+    "WNBA",
+    "NCAA Basketball"
   ],
   "hf_space": "raymuz/googlesaada"
 }
