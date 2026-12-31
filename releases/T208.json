@@ -1,0 +1,13 @@
+{
+  "application": "GoogleSaada V9",
+  "coverage": "Named results in five initial samples. Two other WNBA games showed named winners in a follow-up check. Coverage varies by game and market.",
+  "parent_space_revision": "12af8782dc0b54047e0304d5d6739f6dc0e8d397",
+  "release": "v9-t208",
+  "scope": "Winner names, decimal totals and upcoming fixture search",
+  "site_sha256": {
+    "README.md": "48102a589d18b84911637f4b12100f63d61dbfe7f4a56f18c24c54166fcd381a",
+    "index.html": "b8e4502bda543dd3d3323ef6621a67ce393f5ae75919eb7ec15d61d51918ed11"
+  },
+  "source": "https://github.com/Raymuz/GoogleSaadaModel/tree/v9-t208/releases/T208",
+  "space_revision": "158a0dc9ca49d2d2111b565db5aaa49c24052671"
+}
